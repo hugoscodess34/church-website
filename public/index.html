@@ -4,23 +4,58 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Johane Masowe Chishanu</title>
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/services">Services</a>
-      <a href="/events">Events</a>
-      <a href="/contact">Contact</a>
-    </nav>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="/" class="logo">Johane Masowe Chishanu</a>
+      <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="/" class="active">Home</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/events">Events</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </div>
   </header>
-  <main>
-    <h1>Welcome</h1>
-    <p>Our church homepage.</p>
-  </main>
-  <footer><p>&copy; 2026 Johane Masowe Chishanu</p></footer>
+
+  <section class="hero">
+    <div class="container">
+      <h1>You are welcome here</h1>
+      <p>Replace this with a short welcome message from the church.</p>
+      <a href="/services" class="btn">Join us for a service</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Plan your visit</h2>
+      <div class="card-grid">
+        <div class="card">
+          <h3>Service Times</h3>
+          <p>Add the days and times here.</p>
+        </div>
+        <div class="card">
+          <h3>Location</h3>
+          <p>Add the address or area and directions here.</p>
+        </div>
+        <div class="card">
+          <h3>Contact</h3>
+          <p>Add a phone number or WhatsApp contact here.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Johane Masowe Chishanu</p>
+    </div>
+  </footer>
+
   <script src="/js/main.js"></script>
 </body>
 </html>
